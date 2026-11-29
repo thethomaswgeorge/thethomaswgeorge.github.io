@@ -1,1268 +1,298 @@
 <!DOCTYPE html>
+<!--
+  Hello, fellow developer. There are six easter eggs on this page.
+  Open the console and type pilot.help() if you want hints.
+-->
 <html lang="en">
-
 <head>
-    <title>Thomas George | Ionic Mobile Applications Developer @ 1st Phorm</title>
-    <meta charset="UTF-8">
-    <meta name="description"
-          content="Dedicated and efficient Full-Stack Web Developer with over 8 years experience brainstorming, building, and maintaining business-level software.  I believe in websites and software should each have a unique brand that expresses its unique talent just like people have personalities.">
-    <meta name="keywords"
-          content="Thomas, George, Full Stack, Developer, PHP, jQuery, COBOL, Google Firebase, Dark Mode, Ionic, ReactJS">
-    <meta name="author" content="Thomas George">
-    <meta property="og:title" content="Thomas George | Ionic Mobile Applications Developer @ 1st Phorm">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Thomas George | Ionic Mobile Applications Developer @ 1st Phorm">
-    <meta property="og:description"
-          content="Dedicated and efficient Full-Stack Web Developer with over 8 years experience brainstorming, building, and maintaining business-level software.  I believe in websites and software should each have a unique brand that expresses its unique talent just like people have personalities.">
-    <meta property="og:image" content="http://www.thethomasgeorge.com/img/myProfile.jpg">
-    <meta property="og:url" content="http://www.thethomasgeorge.com/?FB">
-    <meta name="twitter:title" content="Thomas George | Senior Lead Full-Stack Developer">
-    <meta name="twitter:description"
-          content="Dedicated and efficient Full-Stack Web Developer with over 8 years experience brainstorming, building, and maintaining business-level software.  I believe in websites and software should each have a unique brand that expresses its unique talent just like...">
-    <meta name="twitter:image" content=" http://euro-travel-example.com/thumbnail.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@thetwgeorge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css?family=Karla|Roboto" rel="stylesheet">
-    <link rel="shortcut icon" type="image/png" href="img/apple-touch-icon-152x152.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="57x57" href="img/apple-touch-icon-57x57.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="img/apple-touch-icon-114x114.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="img/apple-touch-icon-72x72.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="img/apple-touch-icon-144x144.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="60x60" href="img/apple-touch-icon-60x60.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="120x120" href="img/apple-touch-icon-120x120.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="76x76" href="img/apple-touch-icon-76x76.png"/>
-    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="img/apple-touch-icon-152x152.png"/>
-    <link rel="icon" type="image/png" href="img/favicon-196x196.png" sizes="196x196"/>
-    <link rel="stylesheet" type="text/css" href="style/style.css">
-    <link rel="stylesheet" type="text/css" href="style/mobile.css">
-    <meta name="theme-color" content="#222">
-    <link rel="icon" type="image/png" href="img/favicon-96x96.png" sizes="96x96"/>
-    <link rel="icon" type="image/png" href="img/favicon-32x32.png" sizes="32x32"/>
-    <link rel="icon" type="image/png" href="img/favicon-16x16.png" sizes="16x16"/>
-    <meta name="apple-mobile-web-app-capable" content="yes"/>
-    <link rel="icon" type="image/png" href="img/favicon-128.png" sizes="128x128"/>
-    <meta name="application-name" content="&nbsp;"/>
-    <meta name="msapplication-TileColor" content="#FFFFFF"/>
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css"
-          integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
-    <meta name="msapplication-TileImage" content="img/mstile-144x144.png"/>
-    <meta name="msapplication-square70x70logo" content="img/mstile-70x70.png"/>
-    <meta name="msapplication-square150x150logo" content="img/mstile-150x150.png"/>
-    <meta name="msapplication-wide310x150logo" content="img/mstile-310x150.png"/>
-    <meta name="msapplication-square70x70logo" content="img/mstile-70x70.png"/>
-    <style>
-        .fr {
-            position: absolute;
-            color: #fff;
-            bottom: 20px;
-            height: 36px;
-            right: 65px;
-            background-size: cover;
-            font-size: 39px;
-            width: 38px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thomas George | Senior Frontend &amp; Mobile Engineer</title>
+  <meta name="description" content="Senior frontend and mobile engineer with 10+ years in software, including 6+ years building a cross-platform consumer health and fitness app with Angular, Ionic and Capacitor.">
+  <meta name="author" content="Thomas George">
+  <meta property="og:title" content="Thomas George | Senior Frontend &amp; Mobile Engineer">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Senior frontend and mobile engineer: Angular, TypeScript, Ionic, Capacitor, design systems and AI-assisted development.">
+  <meta property="og:image" content="https://www.thethomasgeorge.com/img/myProfile.jpg">
+  <meta property="og:url" content="https://www.thethomasgeorge.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Thomas George | Senior Frontend &amp; Mobile Engineer">
+  <meta name="twitter:description" content="Senior frontend and mobile engineer: Angular, TypeScript, Ionic, Capacitor, design systems and AI-assisted development.">
+  <meta name="theme-color" content="#F3F6F9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1B2B" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="img/apple-touch-icon-152x152.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    // Apply the saved or system theme before first paint so the page never flashes the wrong colors.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Thomas George","jobTitle":"Senior Software Engineer","url":"https://www.thethomasgeorge.com/","email":"mailto:thethomaswgeorge@yahoo.com","address":{"@type":"PostalAddress","addressLocality":"Booneville","addressRegion":"MS","addressCountry":"US"},"alumniOf":"Mississippi State University","sameAs":["https://www.linkedin.com/in/twgeorge1994/","https://github.com/thethomaswgeorge","https://medium.com/@thetwgeorge"]}
+  </script>
 </head>
-
 <body>
-<div id="container">
-    <div id="head-banner">
-        <div class="overlay">
-            <div class="center-div">
-                    <span id="head-logo">
-                        <img src="img/mstile-310x310.png" alt="Thomas George Portfolio">
-                    </span>
-                <div id="head-ul-span" class="right non-mobile">
-                    <ul>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#blog-listings" target="_blank">Publications</a></li>
-                        <li><a href="#jobs">Experience</a></li>
-                        <li><a href="#work">Projects</a></li>
-                        <li><a href="#social">Social</a></li>
-                    </ul>
-                </div>
-                <div id="mobile-ul-span" class="right mobile">
-                    <i class="fas fa-bars" id="bars"></i>
-                    <ul class="hidden" id="mobile-ul">
-                        <i class="fas fa-times" id="hide-mobile-menu"></i>
-                        <li><a class="hide-mobile-menu" href="#about">About</a></li>
-                        <li><a class="hide-mobile-menu" href="#jobs">Experience</a></li>
-                        <li><a class="hide-mobile-menu" href="#work">Projects</a></li>
-                        <li><a class="hide-mobile-menu" href="#social">Social</a></li>
-                    </ul>
-                </div>
-                <div class="center-div center" id="profile">
-                    <img src="img/myProfile.jpg" id="my-image" alt="Thomas George Profile">
-                    <h1>Thomas George</h1>
-                    <h2>Ionic Mobile Applications Developer</h2>
-                </div>
-            </div>
+<a class="skip" href="#main">Skip to content</a>
 
-        </div>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top" aria-label="Thomas George, back to top">TG</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li class="nav__keep"><a class="nav__cta" href="cv.pdf">Resume</a></li>
+        <li class="nav__keep">
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 class="hero__name">Thomas George</h1>
+        <p class="hero__role">Senior frontend &amp; mobile engineer</p>
+        <svg class="route" viewBox="0 0 600 40" aria-hidden="true" focusable="false">
+          <path class="route__path" d="M6 30 C 120 30, 150 8, 260 12 S 430 34, 594 10"/>
+          <circle class="route__wpt" cx="6" cy="30" r="5"/>
+          <circle class="route__wpt route__wpt--end" cx="594" cy="10" r="5"/>
+        </svg>
+        <p class="hero__lede">I build cross-platform web and mobile apps in Angular, TypeScript, Ionic and Capacitor. For the last six years that has meant a consumer health and fitness app rated 4.7 stars on the App Store and used by hundreds of thousands of people.</p>
+        <ul class="hero__links">
+          <li><a class="btn btn--solid" href="cv.pdf">Download resume (PDF)</a></li>
+          <li><a class="btn" href="mailto:thethomaswgeorge@yahoo.com">Email me</a></li>
+          <li><a class="btn" href="https://www.linkedin.com/in/twgeorge1994/">LinkedIn</a></li>
+          <li><a class="btn" href="https://github.com/thethomaswgeorge">GitHub</a></li>
+        </ul>
+      </div>
+      <figure class="dial" aria-hidden="true">
+        <svg class="dial__ring" viewBox="0 0 240 240" focusable="false">
+          <circle cx="120" cy="120" r="112" class="dial__outer"/>
+          <g class="dial__ticks"></g>
+          <text x="120" y="20" class="dial__card">N</text>
+          <text x="226" y="124" class="dial__card">E</text>
+          <text x="120" y="232" class="dial__card">S</text>
+          <text x="14" y="124" class="dial__card">W</text>
+        </svg>
+        <img class="dial__photo" src="img/myProfile.jpg" alt="" width="200" height="200">
+      </figure>
     </div>
-    <div class="center non-mobile top-quick-ref">
-        <a class="top-ref-links" href="https://github.com/thethomaswgeorge" title="View My Github"
-           target="_blank">Github</a>
-        <a class="top-ref-links" href="https://www.linkedin.com/in/twgeorge1994/" target="_blank"
-           title="View My LinkedIn">LinkedIn</a>
-        <a class="top-ref-links" href="http://thethomasgeorge.com/cv.docx" target="_blank"
-           title="View My Resume">Resume</a>
-        <a href="https://www.youtube.com/channel/UCneRLXtAzwXOc_1mx-0iQlg" class="top-ref-links" target="_blank"
-           title="Check Out My Flights">
-            <img src="img/cessna.png" alt="Cessna 152" style="height: 30px;width: auto;">
-        </a>
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Experience</dt><dd>10+ years in software</dd></div>
+        <div><dt>Current focus</dt><dd>Consumer health &amp; fitness, iOS, Android and web</dd></div>
+        <div><dt>Based in</dt><dd>Booneville, Mississippi (remote)</dd></div>
+      </dl>
     </div>
-    <div id="hidden-info" class="hidden">
-        <div class="hidden project-display" id="ergo-box">
-            <div style="background-image:url('img/ergo.png')" class="left-div">
-            </div>
-            <div class="right-div">
-                <h2>Ergo</h2>
-                <h3>Google Keep Re-design</h3>
-                <p></p>
-                <a href="" class="disabled">View Website</a>
-            </div>
-        </div>
-        <div class="hidden project-display" id="topnotch-box">
-            <div style="background-image:url('img/New Project(1).png')" class="left-div">
+  </section>
 
-            </div>
-            <div class="right-div">
-                <h2>Top Notch</h2>
-                <h3>In-class Educational Resource Software</h3>
-                <p></p>
-            </div>
-        </div>
+  <section class="section" id="about" aria-labelledby="about-h">
+    <div class="wrap two-col">
+      <h2 id="about-h">About</h2>
+      <div class="prose">
+        <p>I own features end to end, from architecture and state management through UI and native iOS and Android delivery. I maintain a design system in a shared component library used across multiple web and mobile apps, and I work with Design before hand-off so new components fit what's planned.</p>
+        <p>I provide technical leadership through code review and mentoring, and I work AI-first with Claude Code for implementation, testing, code review and CI triage, while staying accountable for what ships.</p>
+        <p>Outside of work I write about Angular and engineering on Medium, build side projects, and fly as a private pilot.</p>
+      </div>
     </div>
-    <div class="center-div" style="overflow:hidden;">
-        <div class="center" id="about">
-            <h2 class="head-title">About Me</h2>
-        </div>
-        <div class="center-div center">
-            <p>
-                Dedicated and efficient Mobile Applications Developer with 10+ years experience in planning
-                website design time-lines, creating visually-appealing Front-End layouts, ensuring best and
-                latest mobile security practices, and communicating effectively with team members.
-            </p>
-        </div>
-        <div class="center">
-            <h2 class="head-title">Professional Experience</h2>
-        </div>
-        <div id="jobs">
-            <div class="job-row" id="firstPhorm">
-                <div class="job-left">
-                    <div class="job-img" style="background-image: url('img/1p.png')"></div>
-                </div>
-                <div class="job-right">
-                    <h3>1st Phorm | <i>Mobile Applications Developer</i></h3>
-                    <div>
-                        <small>April 2020 - Present | Remote</small>
-                    </div>
-                    <div>
-                        <button class="tab-btn tag-tool ionic">Ionic</button>
-                        <button
-                                class="tab-btn tag-tool js">Typescript
-                        </button>
-                        <button
-                                class="dark-tab-btn">PHPStorm
-                        </button>
-                        <button class="dark-tab-btn">VSCode</button>
-                        <button class="dark-tab-btn">Github</button>
-                        <button
-                                class="tab-btn tag-tool php">Laravel
-                        </button>
-                        <button
-                                class="dark-tab-btn">PostMan
-                        </button>
-                    </div>
-                    <ul>
-                        <li>Aided in the complete re-design of a nation-wide used app</li>
-                        <li>Document code development and revisions</li>
-                        <li>Create and use software tools to help automate writing code</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="job-row">
+  </section>
 
-                <h3 class="center">BPO USA LLC | <i>Senior Lead Full-Stack Developer</i></h3>
-                <div class="center">
-                    <small class="center">May 2019 - December 2019 | Remote</small>
-                </div>
-                <div class="center">
-                    <button class="dark-tab-btn">VSCode</button>
-                    <button class="dark-tab-btn">Github</button>
-                    <button class="tab-btn tag-tool html">HTML5</button>
-                    <button class="tab-btn tag-tool php">PHP7</button>
-                    <button
-                            class="tab-btn tag-tool css">CSS
-                    </button>
-                    <button
-                            class="tab-btn tag-tool js">Javascript
-                    </button>
-                    <button
-                            class="tab-btn tag-tool js">jQuery
-                    </button>
-                    <button class="dark-tab-btn">PostMan</button>
-                </div>
-                <ul>
-                    <li>Work with an established team of developers and interact with product managers, marketing
-                        teams and designers
-                    </li>
-                    <li>Makes recommendations towards the development of new code or reuse of existing code</li>
-                    <li>Oversee a group of developers to make sure projects and tasks get completed in a timely
-                        manner
-                    </li>
-                </ul>
-            </div>
-            <div class="job-row">
-                <h3 class="center"><a href="https://www.mossyoakproperties.com/" class="underline"
-                                      title="Visit the New Site" target="_blank">Mossy Oak Properties</a>, West Point,
-                    MS |
-                    <i>Software Engineer</i></h3>
-                <div class="center">
-                    <small class="center">August 2018 - May 2019</small>
-                </div>
-                <div class="center">
-                    <button class="dark-tab-btn">Visual Studio</button>
-                    <button class="tab-btn wp">WordPress</button>
-                    <button
-                            class="tab-btn tag-tool js">Javascript
-                    </button>
-                    <button class="dark-tab-btn">C#</button>
-                    <button class="dark-tab-btn">ASP.NET</button>
-                    <button
-                            class="tab-btn tag-tool html">HTML5
-                    </button>
-                    <button class="dark-tab-btn">REST APIs</button>
-                    <button class="tab-btn tag-tool mysql">MySQL</button>
-                </div>
-                <ul>
-                    <li>Integrated data from various back-end services to better connect tools and services.</li>
-                    <li>Writing well-designed, testable, and efficient code by using best programming practices.
-                    </li>
-                </ul>
-            </div>
-
-            <div class="job-row">
-                <h3 class="center">Mabus Agency, Tupelo, MS | <i>Full-Stack Web Developer</i></h3>
-            </div>
-            <div class="center">
-                <small class="center">January 2018 - April 2018</small>
-            </div>
-            <div class="center">
-                <button class="tab-btn wp tag-tool">WordPress</button>
-                <button class="dark-tab-btn">Github</button>
-                <button class="dark-tab-btn">PHPStorm</button>
-                <button class="dark-tab-btn">Java</button>
-                <button
-                        class="tab-btn tag-tool cpp">C++
-                </button>
-                <button class="tab-btn tag-tool html">HTML5</button>
-                <button class="tab-btn tag-tool css">CSS3</button>
-                <button class="tab-btn tag-tool php">PHP7</button>
-                <button
-                        class="tab-btn tag-tool js">Javascript
-                </button>
-            </div>
-            <ul>
-                <li>Work with other departments, stakeholders, and customers on software development improvements,
-                    and implementation issues
-                </li>
-                <li>Participate in specification, design implementation, and support of the product as well as
-                    improved on existing features
-                </li>
-            </ul>
-
-            <div class="job-row">
-                <h3 class="center">Mississippi State University, MS | <i>Front-end Web Developer</i></h3>
-                <div class="center">
-                    <small class="center">January 2015 - December 2017</small>
-                </div>
-                <div class="center">
-                    <button class="dark-tab-btn">Java</button>
-                    <button class="tab-btn tag-tool html">HTML5</button>
-                    <button class="tab-btn tag-tool css">CSS3</button>
-                    <button
-                            class="dark-tab-btn">PostGres
-                    </button>
-                    <button class="dark-tab-btn">SQL Server</button>
-                    <button class="dark-tab-btn">Python</button>
-                    <button class="tab-btn tag-tool php">PHP</button>
-                    <button class="dark-tab-btn">Sublime Text
-                        Editor
-                    </button>
-                    <button class="dark-tab-btn">REST APIs</button>
-                    <button
-                            class="dark-tab-btn">PHPStorm
-                    </button>
-                </div>
-                <ul>
-                    <li>Implement responsible web design principles to ensure that our company website renders well
-                        across multiple devices.
-                    </li>
-                    <li>Monitor website performance, watch for traffic drops related to site usability problems and
-                        rectify the issues.
-                    </li>
-                </ul>
-            </div>
-            <div class="job-row">
-                <h3 class="center">Mississippi State University, MS | <i>Computer Technician</i></h3>
-                <div class="center">
-                    <small class="center">January 2014 - August 2015</small>
-                </div>
-                <div class="center">
-                    <button class="dark-tab-btn">CCleaner</button>
-                    <button class="dark-tab-btn">Sophos
-                        Antivirus
-                    </button>
-                    <button class="dark-tab-btn">Malwarebytes</button>
-                    <button
-                            class="dark-tab-btn">Windows
-                        Installer
-                    </button>
-                </div>
-                <ul>
-                    <li>Setting up hardware and installing while also configuring software and drivers.</li>
-                    <li>Maintaining and repairing technological equipment (e.g. routers) or peripheral devices.</li>
-                </ul>
-            </div>
-
-            <div class="job-row">
-                <h3 class="center">SociallyIn, Starkville, MS | <i>Full-Stack Web Developer</i></h3>
-                <div style="text-align:center">
-                    <small class="center">February 2013 - February 2014</small>
-                </div>
-                <div class="center">
-                    <button class="tab-btn tag-tool wp ">WordPress</button>
-                    ,
-                    <button
-                            class="dark-tab-btn">Hubspot
-                    </button>
-                    <button class="tab-btn tag-tool php">PHP5</button>
-                    <button class="dark-tab-btn">REST APIs</button>
-                    <button class="dark-tab-btn">Sublime Text
-                        Editor
-                    </button>
-                </div>
-                <ul>
-                    <li>Designed and built email templates for WordPress and Hubspot</li>
-                    <li>Conducted research on product themes and templates</li>
-                </ul>
-            </div>
-
-            <div class="job-row">
-                <h3 class="center">Wood Industries, Belmont, MS | <i>Full-Stack Web Developer</i></h3>
-                <div class="center">
-                    <small class="center">February 2012 - February 2013</small>
-                </div>
-                <div class="center">
-                    <button class="tab-btn tag-tool wp">WordPress</button>
-                    <button
-                            class="tab-btn tag-tool php">PHP5
-                    </button>
-                    <button
-                            class="tab-btn tag-tool html">HTML5
-                    </button>
-                    <button
-                            class="tab-btn tag-tool css">CSS3
-                    </button>
-                    <button
-                            class="tab-btn tag-tool mysql">MySQL
-                    </button>
-                    <button
-                            class="tab-btn tag-tool cpp">C++
-                    </button>
-                </div>
-                <ul>
-                    <li>Develop and insert data into databases that support web applications and websites.</li>
-                    <li>Develop and document style guidelines for website content.</li>
-                </ul>
-            </div>
-        </div>
-        <div class="center">
-            <h2 class="head-title">Education</h2>
-        </div>
-        <div id="education">
-            <div class="education-row">
-                <h3>Mississippi State University</h3>
-                <ul>
-                    <li>Graduation: May 2020</li>
-                    <li>Major: Software Engineering</li>
-                </ul>
-            </div>
-            <div class="education-row">
-                <h3>Itawamba Community College</h3>
-                <ul>
-                    <li>Received: Associate of Arts</li>
-                    <li>Graduation: 2014</li>
-                    <li>Major: Computer Engineering</li>
-                </ul>
-            </div>
-            <div class="education-row">
-                <h3>Hatley High School</h3>
-                <ul>
-                    <li>Graduation: 2012</li>
-                    <li>Received High School Diploma</li>
-                </ul>
-            </div>
-        </div>
-        <div class="center">
-            <h2 class="head-title" id="personal-blog">Publications</h2>
-        </div>
-        <div id="blog-listings" class="center">
-<!--            <div class="blog-article center">-->
-<!--                <a href="https://thetwgeorge.medium.com/30-for-the-kids-changing-the-world-through-fitness-6d112bb234a9"-->
-<!--                   title="30 For The Kids | Changing the World Through Fitness" target="_blank">-->
-<!--                    <div class="blog-img"-->
-<!--                         style="background-image: url('https://miro.medium.com/max/720/0*JAgn7NQc8fSF5zVW');background-position: center;">-->
-<!--                        <div class="o3">-->
-<!--                            <h3 class="blog-title light-title">30 For The Kids | Changing the World Through Fitness</h3>-->
-<!--                            <i class="fab fa-medium"></i>-->
-<!--                        </div>-->
-<!--                    </div>-->
-<!--                </a>-->
-<!--            </div>-->
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/detect-react-to-unsuccessful-loading-of-images-and-videos-in-angular-b08830e1d058"
-                   title="Detect & React to Unsuccessful Loading of Images and Videos in Angular" target="_blank">
-                    <div class="blog-img"
-                        style="background-image: url('https://miro.medium.com/v2/resize:fit:720/format:webp/1*AC9frN1qFnn-I2JCycN8fw.png'); background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Detect & React to Unsuccessful Loading of Images and Videos in Angular</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://thetwgeorge.medium.com/getting-started-with-getstream-feeds-in-angular-b9504422eee9"
-                   title="Getting Started With GetStream Feeds in Angular" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wDHVnHQt_5gWxgkWEROufQ.png');background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Getting Started With GetStream Feeds in Angular</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://thetwgeorge.medium.com/how-to-turn-on-dark-mode-in-garmin-connect-db97be29e0e"
-                   title="How to Turn On Dark Mode in Garmin Connect" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1400/1*JvvcfzcTxktQ0KBbOjneRA.png');background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Turning On Garmin Connect Dark Mode</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://thetwgeorge.medium.com/the-simple-effective-way-to-get-ionic-5-running-on-godaddy-6e8113c9b192"
-                   title="The Simple & Effective Way to Get Ionic 5 Running on Godaddy" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1000/1*D3ubYNRO8FwvF_H_lAxXWQ.png');background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">The Simple & Effective Way to Get Ionic 5 Running on
-                                Godaddy</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://thetwgeorge.medium.com/enhance-ionic-adding-bones-to-your-ionic-5-app-92b25c9131a7"
-                   title="Enhance Ionic - Adding Bones to Your Ionic 5 App" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1050/0*x2ULPGuuOg-_fUie');background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Enhance Ionic - Adding Bones to Your Ionic 5 App</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/my-goals-and-aspirations-for-2020-c0b581a2ed26"
-                   title="My Goals and Aspirations For 2020" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/900/0*sSbFdLO9kEJB1mtJ');background-position: center;">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">My Goals And Aspirations For 2020</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/use-your-404-pages-to-be-as-influential-as-amazon-in-ionic-5-a9ed3be3c93d"
-                   title="Use Your 404 Pages To Be As Influential As Amazon in Ionic 5" target="_blank">
-                    <div class="blog-img"
-                         style="background-position: center; background-image: url('https://miro.medium.com/max/900/1*fJkOhhXqRr7hk6Fq_lwo6w.png')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Use Your 404 Pages To Be As Influential As Amazon in
-                                Ionic 5</h3>
-                            <i class="fab fa-medium"></i>
-                            <div class="fr"
-                                 style="background-image: url('https://cdn-images-1.medium.com/fit/c/36/36/1*Xd2uZaVHfrGOP14W_3UQRg.jpeg');"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/how-to-stay-sane-while-working-full-time-remote-3bfb173b8cb5"
-                   title="How To Stay Sane While Working Full-Time Remote" target="_blank">
-                    <div class="blog-img"
-                         style="background-position: center; background-image: url('https://miro.medium.com/max/900/1*Ve87AVYrEny5T2rGCXNFRQ.png')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">How To Stay Sane While Working Full-Time Remote</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://link.medium.com/kmevX1ti77" target="_blank"
-                   title="How I Began My Adventures in the Sky">
-                    <div class="blog-img"
-                         style="background-position: center; background-image: url('https://miro.medium.com/max/900/0*HHv5NNVJK-lJqtJ4')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">How I Began My Adventures in the Sky</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/my-top-5-favorite-repositories-apis-e03b39bceb31"
-                   target="_blank" title="My Top 5 Favorite Repositories & API's">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1000/0*sKUXjzEqlMxL1frz')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">🗽 The Top 4 Most Patriotic Repositories 🇺🇸</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/javascript-in-plain-english/the-different-types-of-ionic-5-starter-template-75091ae916e3"
-                   title="The Different Types of Ionic 5 Starter Template" target="_blank">
-                    <div class="blog-img"
-                         style="background-position: center; background-image: url('https://miro.medium.com/max/1400/1*V2F02E_3tYM_qzodM8D2vg.png')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">The Different Types of Ionic 5 Starter Templates</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/@thetwgeorge/top-3-phpstorm-plugins-i-cant-live-without-4ae4f8dc56b8"
-                   title="Top 3 PHPStorm Plugins I Can’t Live Without" target="_blank">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1400/0*QVD5q3FfYzNjM8Nm')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Top 3 PHPStorm Plugins I Can’t Live Without</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://link.medium.com/X35qy3Gr56" target="_blank"
-                   title="Here's A List of Ideas to Get Started Learning Ionic 5!">
-                    <div class="blog-img"
-                         style="background-image: url('https://cdn-images-1.medium.com/max/1600/0*LRGl2Qa1P23AXUsr.png')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Here's A List of Ideas to Get Started Learning
-                                Ionic 5!</h3>
-                            <i class="fab fa-medium"></i>
-                            <div class="fr"
-                                 style="background-image: url('https://cdn-images-1.medium.com/fit/c/36/36/1*Xd2uZaVHfrGOP14W_3UQRg.jpeg');"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a target="_blank" href="https://link.medium.com/0goisLDCH6"
-                   title="Personalities & Perspectives of UI & UX Design for Websites">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/414/0*Ei1gm3vBzNYvRruV')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Personalities & Perspectives of UI & UX Design for
-                                Websites</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a target="_blank"
-                   href="https://medium.com/@thetwgeorge/top-5-ways-developers-can-make-passive-income-d5742ca726ee?source=your_stories_page---------------------------"
-                   title="Top 5 Ways Developers Can Make Passive Income 💸💸💸">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/700/0*tOposCfZLdISDan3')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Top 5 Ways Developers Can Make Passive Income 💸💸💸
-                            </h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a target="_blank"
-                   href="https://medium.com/ux-in-plain-english/the-biggest-list-of-websites-for-web-design-inspiration-b5ebccca1f0e"
-                   title="The Biggest List of Websites For Web Design Inspiration">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1400/1*Wk8yjN5prJyhX1-BB5LBXA.jpeg');">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">The Biggest List of Websites For Web Design
-                                Inspiration</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a target="_blank" href="https://medium.com/@thetwgeorge/everybody-loves-easter-eggs-aff3a0c4b537"
-                   title="🎉 Everybody Loves Easter Eggs">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1050/1*b38ohML0TMh65OATzpL9sA.jpeg');">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">🎉 Everybody Loves Easter Eggs</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://medium.com/swlh/adding-badge-notifications-with-ionic-4-and-angular-f42c4be2ff9b"
-                   target="_blank" title="Adding Badge Notifications with Ionic 4 and Angular">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1050/1*9NHPYyf4-RXvTrRd0qjNhA.jpeg');">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">Adding Badge Notifications with Ionic 5 and Angular
-                            </h3>
-                            <i class="fab fa-medium"></i>
-                            <div class="fr"
-                                 style="background-image: url('https://cdn-images-1.medium.com/fit/c/36/36/1*Xd2uZaVHfrGOP14W_3UQRg.jpeg');"></div>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="blog-article center">
-                <a href="https://thetwgeorge.medium.com/the-one-thing-people-need-to-save-mississippi-64371f7a8738"
-                   target="_blank" title="The One Thing People Need to Save Mississippi">
-                    <div class="blog-img"
-                         style="background-image: url('https://miro.medium.com/max/1400/0*wbCoHbORLQIBrEpR')">
-                        <div class="o3">
-                            <h3 class="blog-title light-title">The One Thing People Need to Save Mississippi</h3>
-                            <i class="fab fa-medium"></i>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-        <div class="center">
-            <h2 class="head-title" id="videos">Videos</h2>
-        </div>
-        <div id="videos-container" class="center">
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=6WDbpd86ij4" target="_blank" title="">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/6WDbpd86ij4/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBSOaw1wcyUoJxi4Xy8cdg_hTEQLA');background-size: cover;background-position: center;">
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=dtoGFuUAg-s"
-                   title="Night Flying Over Fireworks | Private Pilot Lesson #7" target="_blank">
-                    <div class="video-img"
-                         style="background-position: center;background-image: url('https://i.ytimg.com/vi/dtoGFuUAg-s/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLBxlwFAvd2lN9uFQhEzd4NsYKQpxg')">
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=Cm2_T-OtUds"
-                   title="Private Pilot Training Flight #4 (Part 2/2)" target="_blank">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/Cm2_T-OtUds/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLCNwOosCU27AxhetAwCDdpnkx5WdA')">
-                        <div class="o3">
-                            <h3 class="video-title light-title">Private Pilot Lesson #5 | Turns Around A Point | STF
-                            </h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=d7_WjTKnww8"
-                   title="Private Pilot Training Flight #4 (Part 2/2)" target="_blank">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/d7_WjTKnww8/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLA92gfT_76SrMh-Bmw54duV2QuqrQ')">
-                        <div class="o3">
-                            <h3 class="video-title light-title">Private Pilot Training Flight #4 (Part 2/2)</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=HGSTDRPEYX8"
-                   title="Private Pilot Training Flight #4 (Part 1/2)" target="_blank">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/SGFUHPu3Pck/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLA_esLL6yfSmDjhgkB50BXgwbvGEg')">
-                        <div class="o3">
-                            <h3 class="video-title light-title">Private Pilot Training Flight #4 (Part 1/2)</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=SGFUHPu3Pck"
-                   title="Private Pilot Training Flight #3 (Part 2/2)" target="_blank">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/vz9FZt2SIj0/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLDxREXTI3e3sTjWxNI4GHkTslXxmA')">
-                        <div class="o3">
-                            <h3 class="video-title light-title">Private Pilot Training Flight #3 (Part 2/2)</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-            <div class="video">
-                <a href="https://www.youtube.com/watch?v=vz9FZt2SIj0"
-                   title="Private Pilot Training Flight #3 (Part 1/2)" target="_blank">
-                    <div class="video-img"
-                         style="background-image: url('https://i.ytimg.com/vi/vz9FZt2SIj0/hqdefault.jpg?sqp=-oaymwEZCPYBEIoBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLDxREXTI3e3sTjWxNI4GHkTslXxmA')">
-                        <div class="o3">
-                            <h3 class="video-title light-title">Private Pilot Training Flight #3 (Part 2/2)</h3>
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-        <div class="center">
-            <h2 class="head-title" id="previous-projects">Projects</h2>
-        </div>
-        <div id="optionLanguage" class="center">
-            <button id="all-btn" class="tab-btn current-btn" onclick="displayProjects('all')">All Projects</button>
-            <button id="html5-btn" class="tab-btn" onclick="displayProjects('html5')">HTML5</button>
-            <button id="react-btn" class="tab-btn" onclick="displayProjects('react')">ReactJS</button>
-            <button id="backbone-btn" class="tab-btn" onclick="displayProjects('backbone')">BackboneJS</button>
-            <button id="css3-btn" class="tab-btn" onclick="displayProjects('css3')">CSS3</button>
-            <button id="php-btn" class="tab-btn" onclick="displayProjects('php')">PHP</button>
-            <button id="jquery-btn" class="tab-btn" onclick="displayProjects('jquery')">jQuery</button>
-            <button id="cpp-btn" class="tab-btn" onclick="displayProjects('cpp')">C++</button>
-            <button id="mysql-btn" class="tab-btn" onclick="displayProjects('mysql')">MySQL</button>
-            <button id="firebase-btn" class="tab-btn" onclick="displayProjects('firebase')">Google Firebase</button>
-        </div>
-        <div id="work">
-            <!--
-        <a href="#cruise-div" title="More Information">
-            <div class="project-box" id="cruise" style="background-image: url('img/cruise2.png')">
-            </div>
-        </a>-->
-<!--            <a href="https://1stphormrecipes.com/" target="_blank"-->
-<!--               title="1st Phorm Recipes">-->
-<!--                <span class="project-box" id="1pRecipes" style="background-image: url('https://1stphormrecipes.com/assets/images/seo.jpg')"></span>-->
-<!--            </a>-->
-<!--            <a href="https://apps.garmin.com/en-US/apps/2ab20414-b1e4-417c-8bc9-9dbf4232298c" target="_blank"-->
-<!--               title="1st Phorm Watch Faces for Garmin">-->
-<!--                <span class="project-box" id="1pWF" style="background-image: url('img/garmin.png')">-->
-<!--                        <img class="extra" src="img/connect-iq.png" alt="Available on Garmin Connect IQ">-->
-<!--                </span>-->
-<!--            </a>-->
-<!--            <a href="https://thirty-for-the-kids.herokuapp.com/" target="_blank" title="30 For The Kids App">-->
-<!--                    <span class="project-box" id="30ftk" style="background-image: url('img/30ftkc.png')"></span>-->
-<!--            </a>-->
-            <a href="#fs-div" title="More information">
-                <span class="project-box" id="fs" style="background-image: url('img/fs.jpg')"></span>
-            </a>
-            <!--                <a href="#scout-div" title="More information" class="html5 php css3 mysql">-->
-            <!--                    <div class="project-box" id="scout"-->
-            <!--                        style="background-image: url('https://www.scoutturf.com/img/background.jpg')">-->
-            <!--                        <div class="o-5" style="padding: 69px 0;">-->
-            <!--                            <img src="https://www.scoutturf.com/img/logo.png">-->
-            <!--                        </div>-->
-            <!--                    </div>-->
-            <!--                </a>-->
-            <a href="#cFc-div" title="More Information" class="html5 react mysql css3">
-                <div class="project-box" id="cFc" style="background-image: url('img/chargeForcharge.png')"></div>
-            </a>
-            <a href="#ergo-div" title="More Information" class="html5 css3 firebase react">
-                <div class="project-box" id="ergo" style="background-image: url('img/ergo.png')">
-                    <i class="fab fa-github-alt onGitHub light"
-                       style="position: absolute;bottom: 0;right: 0;font-size: 35px;box-sizing: border-box;margin: 6px 9px;/*! float: right; */"></i>
-                </div>
-            </a><a href="#glory-div" title="More Information" class="html5 css3 jquery">
-            <div class="project-box" id="glory" style="background-image: url('img/New Project (1).png')">
-            </div>
-        </a><a href="#moolah-div" title="More Information" class="html5 php css3 mysql">
-            <div class="project-box" id="moolah" style="background-image: url('img/moolah.png')">
-            </div>
-        </a>
-            <a href="#topnotch-div" title="More Information" class="html5 php css3 jquery mysql">
-                <div class="project-box" id="topnotch" style="background-image: url('img/New Project(1).png')">
-
-                </div>
-            </a>
-            <a href="#ttl-div" title="More Information" class="html5 php css3 mysql">
-                <div class="project-box" id="ttl"
-                     style="background-image: url('img/17854922_1251982241521936_8519234958610297504_o.jpg');">
-
-                </div>
-            </a>
-            <a href="#reach-div" title="More Information" class="html5 php css3 jquery mysql">
-                <div class="project-box" id="reach" style="background-image: url('img/reach.png')">
-
-                </div>
-            </a>
-            <a href="#merge-div" title="More Information" class="html5 php css3 jquery mysql">
-                <div class="project-box" id="merge" style="background-image: url('img/New Project (2).png')">
-
-                </div>
-            </a>
-            <a href="#rotg-div" title="More Information" class="html5 php css3 jquery mysql">
-                <div class="project-box" id="rotg" style="background-image: url('img/rotg.jpg')">
-
-                </div>
-            </a>
-            <a href="#mla-div" title="More Information" class="wordpress html5 css3 php jquery">
-                <div class="project-box" id="mla" style="background-image: url('img/New Project (3).png')">
-
-                </div>
-            </a>
-            <!--
-        <a href="#kreadiv-div" title="More Information">
-            <div class="project-box" id="kreadiv" style="background-image: url('img/New Project (5).png')">
-
-            </div>
-        </a>-->
-            <a href="#bibliotaf-div" title="More Information" class="html5 jquery firebase">
-                <div class="project-box" id="bibliotaf" style="background-image: url('img/New Project (4).png')">
-
-                </div>
-            </a>
-            <a href="#validate-div" title="More Information" class="html5 css3 react firebase">
-                <div class="project-box" id="validate" style="background-image: url('img/New Project (7).png')">
-
-                    <i class="fab fa-github-alt onGitHub light"
-                       style="position: absolute;bottom: 0;right: 0;font-size: 35px;box-sizing: border-box;margin: 6px 9px;/*! float: right; */"></i>
-                </div>
-            </a>
-            <a href="#urge-div" title="More Information" class="html5 css3 react firebase">
-                <div class="project-box" id="urge" style="background-image: url('img/New Project (6).png')">
-
-                </div>
-            </a>
-            <a href="#heap-div" title="More Information" class="html5 css3 php mysql">
-                <div class="project-box" id="heap" style="background-image: url('img/heap2.png')">
-
-                </div>
-            </a>
-            <!--
-<div class="project-box" id="wishful" style="background-image: url('New Project (8).png')">
-
-</div>-->
-        </div>
+  <section class="section" id="experience" aria-labelledby="exp-h">
+    <div class="wrap two-col">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="flightlog">
+        <li class="leg leg--current">
+          <div class="leg__head">
+            <h3>Senior Software Engineer</h3>
+            <p class="leg__org">1st Phorm International, remote</p>
+            <p class="leg__when"><time datetime="2020-04">Apr 2020</time> to present</p>
+          </div>
+          <ul class="leg__notes">
+            <li>Develop and maintain the company's flagship cross-platform fitness and nutrition app (Angular, Ionic, Capacitor), rated 4.7 stars on the App Store and serving hundreds of thousands of users.</li>
+            <li>Designed and built a social community feature end to end, from data services and state management to UI.</li>
+            <li>Built a new customer-facing web application from the ground up, including its registration and authentication flows.</li>
+            <li>Built program-management tooling for the company's coaching staff, streamlining how coaches create and reuse client programs.</li>
+            <li>Co-led a major native platform upgrade, keeping the iOS and Android apps current with Apple and Google requirements.</li>
+            <li>Maintain the design system in a shared component library used across multiple web and mobile apps, partnering with Design before hand-off.</li>
+            <li>Review code and mentor engineers on Angular architecture, state management and coding standards.</li>
+            <li>Work AI-first with Claude Code for implementation, testing, code review and CI triage.</li>
+          </ul>
+        </li>
+        <li class="leg">
+          <div class="leg__head">
+            <h3>Senior Lead Full-Stack Developer</h3>
+            <p class="leg__org">BPO USA LLC</p>
+            <p class="leg__when"><time datetime="2019-05">May 2019</time> to <time datetime="2019-12">Dec 2019</time></p>
+          </div>
+          <ul class="leg__notes">
+            <li>Led development of full-stack web applications using TypeScript and PHP.</li>
+            <li>Drove requirements, implementation and optimization of highly used internal tools.</li>
+          </ul>
+        </li>
+        <li class="leg">
+          <div class="leg__head">
+            <h3>Software Engineer</h3>
+            <p class="leg__org">Mossy Oak Properties, West Point, MS</p>
+            <p class="leg__when"><time datetime="2018-08">Aug 2018</time> to <time datetime="2019-05">May 2019</time></p>
+          </div>
+          <ul class="leg__notes">
+            <li>Developed enterprise web features using ASP.NET, WordPress, JavaScript and MySQL.</li>
+            <li>Integrated backend services and APIs to improve business operations.</li>
+          </ul>
+        </li>
+        <li class="leg leg--compact">
+          <div class="leg__head">
+            <h3>Earlier roles</h3>
+            <p class="leg__when"><time datetime="2012-09">2012</time> to <time datetime="2015-01">2015</time></p>
+          </div>
+          <ul class="leg__notes">
+            <li>Web Designer, Woods Industries: redesigned the corporate website end to end in JavaScript, HTML and CSS.</li>
+            <li>IT Technician, Mississippi State University.</li>
+            <li>Web Designer, Prime Designs Furniture.</li>
+          </ul>
+        </li>
+      </ol>
     </div>
-    <div id="hidden-projects">
-        <div id="cFc-div" class="hidden project-info">
-            <div class="center-div">
-                <div class="logo-info">
-                    <iframe width="400" height="225" src="" data-src="https://www.youtube.com/embed/M72OEuArmnc"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
-                </div>
-                <div class="logo-text">
-                    <h3>Charge For Charge</h3>
-                    <p>Coffee bar, restaurant, retail or whatever you are, if you have a place where people sit down
-                        and use electricity, then you have an opportunity for an additional revenue stream. Charge 4
-                        Charge can turn a previous detriment into an ally, creating a passive top line boost that
-                        the business owner does not have to work for past the installation. Select your business
-                        type from the icons below to view various plans and to talk about getting on board with
-                        Charge 4 Charge!</p>
-                    <a href="https://getcharge4charge.com/?portfolio" target="_blank" class="visit-a"
-                       title="Visit Charge 4 Charge">Visit Site</a>
-                </div>
-            </div>
+  </section>
+
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap two-col">
+      <h2 id="skills-h">Skills</h2>
+      <div class="skills">
+        <div class="skills__group">
+          <h3>Languages &amp; frameworks</h3>
+          <ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Angular (standalone components)</li><li>RxJS</li><li>NGXS</li><li>Ionic</li><li>Capacitor</li><li>Node.js</li><li>HTML/SCSS</li></ul>
         </div>
-        <div id="urge-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (6).png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Automated Marketing Software</h3>
-                    <h5 class="programming-languages"><span class="tag-tool html">HTML5</span>, <span
-                            class="tag-tool css">CSS3</span>, ReactJS, Google Firebase</h5>
-                    <p>This is a software I built to compete with Good Adsense. It enables website owners to
-                        advertise their services easily and effectively through their website and other websites
-                        while keeping a detailed log of the actions and location of the visitors.</p>
-                </div>
-
-            </div>
+        <div class="skills__group">
+          <h3>Mobile</h3>
+          <ul class="tags"><li>iOS &amp; Android builds</li><li>Native plugins</li><li>Push notifications</li><li>In-app subscriptions</li><li>Health data</li></ul>
         </div>
-        <div id="validate-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (7).png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Web Analytics Software</h3>
-                    <h5 class="programming-languages">HTML5, CSS3, ReactJS, Google Firebase</h5>
-                    <p>The purpose of this project came to me when I was having trouble with Google Analytics and
-                        getting it to show me relevant and detailed steps that I can take to improve my traffic
-                        based on what my traffic was currently made up of.</p>
-                    <a href="#" title="Link Coming Soon" class="visit-a">Link Coming Soon..</a>
-                </div>
-
-            </div>
+        <div class="skills__group">
+          <h3>Tooling &amp; delivery</h3>
+          <ul class="tags"><li>Monorepo tooling</li><li>Jest</li><li>Linting &amp; formatting</li><li>Git</li><li>CI/CD</li><li>AWS</li></ul>
         </div>
-        <div id="bibliotaf-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (4).png')" class="logo-info">
-                </div>
-                <div class="logo-text">
-                    <h3>Book Lending Website</h3>
-                    <h5 class="programming-languages">HTML5, CSS3, PHP, MySQL, jQuery</h5>
-                    <p>I thought of this idea one day when I was reading, and thought about how it would be neat to
-                        share your books with others once you have read them for a small fee (+shipping).</p>
-                    <a href="#" title="Link Coming Soon" class="visit-a">Link Coming Soon..</a>
-                </div>
-
-            </div>
+        <div class="skills__group">
+          <h3>Practices</h3>
+          <ul class="tags"><li>Design systems</li><li>Angular architecture &amp; design patterns</li><li>Cross-browser &amp; cross-device UI</li><li>Code review &amp; mentoring</li><li>AI-assisted development</li><li>Agile</li></ul>
         </div>
-        <div id="kreadiv-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (5).png')" class="logo-info">
-                </div>
-                <div class="logo-text">
-                    <h3>Website Designs & Themes</h3>
-                    <h5 class="programming-languages"></h5>
-                    <p></p>
-                </div>
-
-            </div>
+        <div class="skills__group">
+          <h3>Also</h3>
+          <ul class="tags"><li>React</li><li>PHP/Laravel</li><li>REST APIs</li><li>Firebase</li></ul>
         </div>
-        <div id="mla-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (3).png')" class="logo-info">
-                </div>
-                <div class="logo-text">
-                    <h3>Online Tactical Store</h3>
-                    <p></p>
-                </div>
-            </div>
-        </div>
-        <div id="rotg-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/rotg.jpg')" class="logo-info">
-                </div>
-                <div class="logo-text">
-                    <h3>Remote Job Listing Board</h3>
-                    <h5 class="programming-languages">HTML5, CSS3, jQuery, PHP7</h5>
-                    <p>Remote On The Go gives people the ability to find them a dream job that enables work while
-                        traveling the world.</p>
-                    <a href="https://www.remoteonthego.com/?portfolio" target="_blank" id="rotg-button"
-                       title="Visit Remote On The Go" class="visit-a">Visit Site</a>
-                </div>
-            </div>
-        </div>
-        <div id="merge-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (2).png')" class="logo-info">
-                </div>
-                <div class="logo-text">
-                    <h3>Social Media Automation Platform</h3>
-                    <h5 class="programming-languages">HTML5, CSS3, jQuery, PHP7</h5>
-                    <p>This was my attempt at making a mox between Buffer and Hootsuite. </p>
-                    <a href="#" title="Link Coming Soon" class="visit-a">Link Coming Soon..</a>
-                </div>
-            </div>
-        </div>
-        <div id="reach-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/reachtransparent.png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Text-based Marketing Platform</h3>
-                    <p>I was contracted by a company in Minnesota to build this online software. The goal was to
-                        create a text-based marketing application that revolved around subscription-based pricing
-                        plan.</p>
-                    <a href="#" title="Link Coming Soon" class="visit-a">Link Coming Soon..</a>
-                </div>
-            </div>
-        </div>
-        <div id="ttl-div" class="hidden project-info">
-            <div class="center-div">
-                <div class="logo-info">
-                    <iframe width="400" height="225" src="" data-src="https://www.youtube.com/embed/GJyLGIAeVKU"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
-                </div>
-                <div class="logo-text">
-                    <h3>Teacher Lesson Plan Marketplace</h3>
-                    <p>The thought to have a Lesson Plan marketplace was seeing my friends that were teachers build
-                        these amazing projects and activties for their kids while having to throw them all away or
-                        put them in storage until next year. All those activites. Just lying in the garbage or
-                        storage. So I thought of a way to put them all to good use. Create a database of goods for
-                        the teachers to buy and sell. </p>
-                    <a href="https://www.theteacherslounge.co/?portfolio" target="_blank" class="visit-a"
-                       title="Visit The Teachers' Lounge">Visit Site</a>
-                </div>
-
-            </div>
-        </div>
-        <div id="topnotch-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project(1).png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>University-based Education Software</h3>
-                    <p>They say <i><a id="struggle-id" href="https://www.youtube.com/watch?v=r56wALXri0U"
-                                      target="_blank">Innovation is born from the struggle</a></i>, and well... I built
-                        this one specifically because the current education platform my University was using was
-                        sub-par and I wanted to design my own platform for the Student and the Teacher to come
-                        together in one place to grow, learn, and understand each topic.</p>
-                    <a href="http://www.thethomasgeorge.com/topnotch" target="_blank" id="topnotch-button"
-                       title="Visit Top Notch University" class="visit-a">Visit Site</a>
-
-                </div>
-
-            </div>
-        </div>
-        <div id="cruise-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/cruise2.png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Car Dealership Landing Page Software</h3>
-                    <p></p>
-                </div>
-
-            </div>
-        </div>
-        <div id="moolah-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/moolah.png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Shopify/WordPress Rewards App</h3>
-                    <p></p>
-                    <a href="#" title="Link Coming Soon.." class="visit-a">Link Coming Soon..</a>
-                </div>
-
-            </div>
-        </div>
-        <div id="glory-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/New Project (1).png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Church Event Organizer</h3>
-                    <p></p>
-                    <a href="http://www.goglory.co/?portfolio" target="_blank" class="visit-a"
-                       title="Visit Glory">Visit Site</a>
-
-                </div>
-
-            </div>
-        </div>
-        <div id="scout-div" class="hidden project-info">
-            <div class="center-div">
-                <div class="logo-info">
-                    <iframe width="400" height="225" src="" data-src="https://www.youtube.com/embed/zNbR9DJzqXw"
-                            allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
-                            allowfullscreen></iframe>
-                    <div class="video-icon">
-                        <a href="https://www.facebook.com/ScoutTurf" target="_blank" title="View Facebook Page!"><i
-                                class="fab fa-facebook"></i></a>
-                        <a href="https://www.linkedin.com/company/scout-turf" target="_blank"
-                           title="Visit the LinkedIn Page!"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
-                </div>
-                <div class="logo-text">
-                    <h3>Scout Turf | Pesticide and Field Records Management</h3>
-                    <p>Scout Turf is the one-stop-shop for keeping all of your environmental records for Pesticide
-                        Applications.</p>
-                    <a href="https://www.scoutturf.com/?porfolio" target="_blank" title="Visit Scout Turf"
-                       class="visit-a">Visit Site</a>
-                </div>
-            </div>
-        </div>
-        <div id="ergo-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image:url('img/ergo.png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Google Keep Re-design</h3>
-                    <h5 class="programming-languages"><span class="tag-tool html">HTML5</span>, <span
-                            class="tag-tool css">CSS3</span>, <span class="tag-tool react">ReactJS</span>, Google
-                        Firebase</h5>
-                </div>
-            </div>
-        </div>
-<!--        <div id="30ftk-div" class="hidden project-info">-->
-<!--            <div class="center-div">-->
-<!--                <div class="logo-info" style="background-image: url('img/fs.jpg')">-->
-
-<!--                </div>-->
-<!--                <div class="logo-text">-->
-<!--                    <h3>30 For The Kids App</h3>-->
-<!--                    <p>This I created in my spare time to help all the people who help support this great charity by-->
-<!--                        participating in the 30 days of working out.</p>-->
-
-<!--                    <a href="https://thirty-for-the-kids.herokuapp.com/" target="_blank"-->
-<!--                       title="Visit 30 For The Kids App" class="visit-a">View App</a>-->
-<!--                </div>-->
-<!--            </div>-->
-<!--        </div>-->
-        <div id="fs-div" class="hidden project-info">
-            <div class="center-div">
-                <div class="logo-info" style="background-image: url('img/fs.jpg')"></div>
-                <div class="logo-text">
-                    <h3>Flicker & Shine</h3>
-                    <div class="social-icons">
-                        <a href="https://www.facebook.com/FlickerAndShineShop" target="_blank"
-                           title="View Flicker & Shine's Facebook">
-                            <i class="fab fa-facebook-square"></i>
-                        </a>
-                        <a href="https://www.instagram.com/flickerandshineshop/" style="margin: 10px;" target="_blank"
-                           title="View Flicker & Shine's Instagram">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                    </div>
-                    <p>Welcome to Flicker & Shine! Here we aim to impress with the quality of our hand-poured wood wick
-                        candles made right in the heart of Mississippi!</p>
-
-                    <a href="https://www.flickerandshine.com/?porfolio" target="_blank" title="Visit Flicker & Shine"
-                       class="visit-a">Visit The Store</a>
-                </div>
-            </div>
-        </div>
-        <div id="heap-div" class="hidden project-info">
-            <div class="center-div">
-                <div style="background-image: url('img/heap2.png')" class="logo-info">
-
-                </div>
-                <div class="logo-text">
-                    <h3>Heap Invoice Software</h3>
-                    <p></p>
-                </div>
-            </div>
-        </div>
+      </div>
     </div>
-    <div id="social">
-        <div class="center center-div">
-            <!-- Facebook -->
-            <a href="cv.docx" target="_blank" title="Microsft Word Resume">
-                <i class="fas fa-file-word"></i>
-            </a>
-            <a href="cv.pdf" target="_blank" title="PDF Resume">
-                <i class="far fa-file-pdf"></i>
-            </a>
-            <a href="https://www.facebook.com/thethomasgeorge" target="_blank" title="Facebook">
-                <i class="fab fa-facebook-square"></i>
-            </a>
-            <a href="https://m.me/thethomasgeorge" target="_blank" title="Facebook Messenger">
-                <i class="fab fa-facebook-messenger"></i>
-            </a>
-            <a href="https://www.twitter.com/thetwgeorge" target="_blank" title="Twitter">
-                <i class="fab fa-twitter-square"></i>
-            </a>
-            <a href="https://codepen.io/thethomaswgeorge/" target="_blank" title="CodePen">
-                <i class="fab fa-codepen"></i>
-            </a>
-            <a href="https://github.com/thethomaswgeorge" target="_blank" title="Github">
-                <i class="fab fa-github-square"></i>
-            </a>
-            <a href="https://www.instagram.com/thethomaswgeorge/" target="_blank" title="Instagram">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/twgeorge1994/" target="_blank" title="Linkedin">
-                <i class="fab fa-linkedin"></i>
-            </a>
-            <a href="https://bit.ly/3h3shSk" target="_blank" title="Youtube">
-                <i class="fab fa-youtube-square"></i>
-            </a>
-            <a href="http://t.me/thethomasgeorge" target="_blank" title="Telegram">
-                <i class="fab fa-telegram"></i>
-            </a>
-            <a href="https://medium.com/@thetwgeorge" target="_blank" title="Medium">
-                <i class="fab fa-medium"></i>
-            </a>
+  </section>
 
-        </div>
+  <section class="section" id="projects" aria-labelledby="proj-h">
+    <div class="wrap two-col">
+      <h2 id="proj-h">Side projects</h2>
+      <ul class="projects">
+        <li class="project">
+          <img src="img/scoutturf.png" alt="" width="96" height="96" loading="lazy">
+          <div>
+            <h3><a href="https://www.scoutturf.com/">Scout Turf</a></h3>
+            <p>Pesticide application and field record management for turf professionals.</p>
+          </div>
+        </li>
+        <li class="project">
+          <img src="img/rotg.jpg" alt="" width="96" height="96" loading="lazy">
+          <div>
+            <h3><a href="https://www.remoteonthego.com/">Remote On The Go</a></h3>
+            <p>A remote-job board for people who want to work while they travel.</p>
+          </div>
+        </li>
+        <li class="project">
+          <img src="img/chargeForcharge.png" alt="" width="96" height="96" loading="lazy">
+          <div>
+            <h3><a href="https://getcharge4charge.com/">Charge 4 Charge</a></h3>
+            <p>Lets coffee shops, restaurants and stores earn from the outlets customers already use.</p>
+          </div>
+        </li>
+        <li class="project project--noimg">
+          <div>
+            <h3><a href="https://www.theteacherslounge.co/">The Teachers Lounge</a></h3>
+            <p>A marketplace where teachers buy and sell lesson plans and classroom activities instead of throwing them away.</p>
+          </div>
+        </li>
+      </ul>
     </div>
-    <!--
-<div id="contact">
-    <div class="center-div">
-        <form action="" method="post">
-            <input type="text" name="Name" required="required" placeholder="First & Last Name" class="form-input">
-            <input type="email" name="Email" placeholder="E-mail Address" class="form-input" required="required">
-            <select name="reason" required="required" class="form-input">
-                <option value="">Reason for contacting</option>
-                <option value="jobOffer">Job Offer</option>
-                <option value="projectCreate">Create a New Project Proposal</option>
-                <option value="other">Other</option>
-            </select>
-            <textarea placeholder="Enter Message.." required="required" name="Message" style="height: 150px;" class="form-input"></textarea>
-            <input type="submit" value="Send Message">
-        </form>
+  </section>
+
+  <section class="section" id="writing" aria-labelledby="writing-h">
+    <div class="wrap two-col">
+      <h2 id="writing-h">Writing</h2>
+      <div>
+        <ul class="articles">
+          <li><a href="https://medium.com/@thetwgeorge/detect-react-to-unsuccessful-loading-of-images-and-videos-in-angular-b08830e1d058">Detect &amp; react to unsuccessful loading of images and videos in Angular</a></li>
+          <li><a href="https://thetwgeorge.medium.com/getting-started-with-getstream-feeds-in-angular-b9504422eee9">Getting started with GetStream feeds in Angular</a></li>
+          <li><a href="https://medium.com/swlh/adding-badge-notifications-with-ionic-4-and-angular-f42c4be2ff9b">Adding badge notifications with Ionic and Angular</a></li>
+          <li><a href="https://thetwgeorge.medium.com/enhance-ionic-adding-bones-to-your-ionic-5-app-92b25c9131a7">Enhance Ionic: adding skeleton screens to your app</a></li>
+          <li><a href="https://medium.com/@thetwgeorge/use-your-404-pages-to-be-as-influential-as-amazon-in-ionic-5-a9ed3be3c93d">Use your 404 pages to be as influential as Amazon</a></li>
+          <li><a href="https://medium.com/@thetwgeorge/how-to-stay-sane-while-working-full-time-remote-3bfb173b8cb5">How to stay sane while working full-time remote</a></li>
+          <li><a href="https://link.medium.com/kmevX1ti77">How I began my adventures in the sky</a></li>
+        </ul>
+        <p class="more"><a href="https://medium.com/@thetwgeorge">All articles on Medium</a></p>
+      </div>
     </div>
-</div>-->
-    <div id="footer">
-        <div class="center-div center">
-            <small>Copyright &copy; 2023 | Created and Owned by Thomas George | Fonts by <a href="https://fonts.google.com"
-                                                                                            target="_blank"
-                                                                                            title="Google Fonts">Google
-                Fonts</a> | Icons by <a
-                    href="https://fontawesome.com/" target="_blank" title="FontAwesome">FontAwesome</a> | Stock
-                Image by <a href="https://www.pexels.com/photo/close-up-of-computer-keyboard-248515/"
-                            target="_blank" title="Pexels">Pexels</a> <i onclick="darkMode()"
-                                                                         class="fas fa-moon moon-darkmode"></i></small>
-        </div>
+  </section>
+
+  <section class="section" id="education" aria-labelledby="edu-h">
+    <div class="wrap two-col">
+      <h2 id="edu-h">Education</h2>
+      <ul class="edu">
+        <li><h3>B.S. Software Engineering</h3><p>Mississippi State University, 2014 to 2019</p></li>
+        <li><h3>Associate of Arts</h3><p>Itawamba Community College, 2012 to 2014</p></li>
+      </ul>
     </div>
-</div>
-</body>
-<footer>
-    <script src="https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.3.1.min.js"></script>
-    <script src="js/script.min.js"></script>
-    <script>
-        function init() {
-            var vidDefer = document.getElementsByTagName('iframe');
-            for (var i = 0; i < vidDefer.length; i++) {
-                if (vidDefer[i].getAttribute('data-src')) {
-                    vidDefer[i].setAttribute('src', vidDefer[i].getAttribute('data-src'));
-                }
-            }
-        }
+  </section>
+  <aside id="logbook" class="logbook" tabindex="-1" hidden aria-labelledby="logbook-h">
+    <div class="wrap">
+      <h2 id="logbook-h">Captain's logbook</h2>
+      <p>You found the hardest easter egg. A few things that don't fit on a resume:</p>
+      <ul>
+        <li>I trained as a private pilot, and my early lessons are still on <a href="https://www.youtube.com/channel/UCneRLXtAzwXOc_1mx-0iQlg">YouTube</a>.</li>
+        <li>The first version of this site had easter eggs too. I wrote about why in <a href="https://medium.com/@thetwgeorge/everybody-loves-easter-eggs-aff3a0c4b537">Everybody loves easter eggs</a>.</li>
+        <li>If you're hiring and made it this far, you already know I sweat the details. Email me at <a href="mailto:thethomaswgeorge@yahoo.com">thethomaswgeorge@yahoo.com</a>.</li>
+      </ul>
+      <button type="button" class="btn logbook__close">Close the logbook</button>
+    </div>
+  </aside>
+</main>
 
-        window.onload = init;
-    </script>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-93841008-3"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-
-        gtag('js', new Date());
-
-        gtag('config', 'UA-93841008-3');
-    </script>
-
+<footer class="footer" id="contact">
+  <div class="wrap">
+    <h2>Let's talk</h2>
+    <p class="footer__lede">I'm open to senior frontend and mobile roles. The quickest way to reach me is email.</p>
+    <p><a class="footer__mail" href="mailto:thethomaswgeorge@yahoo.com">thethomaswgeorge@yahoo.com</a></p>
+    <ul class="footer__links">
+      <li><a href="https://www.linkedin.com/in/twgeorge1994/">LinkedIn</a></li>
+      <li><a href="https://github.com/thethomaswgeorge">GitHub</a></li>
+      <li><a href="https://medium.com/@thetwgeorge">Medium</a></li>
+      <li><a href="https://www.youtube.com/channel/UCneRLXtAzwXOc_1mx-0iQlg">Flying videos on YouTube</a></li>
+    </ul>
+    <p class="footer__fine">&copy; <span id="year">2026</span> Thomas George</p>
+  </div>
 </footer>
 
+<script src="js/site.js" defer></script>
+</body>
 </html>
